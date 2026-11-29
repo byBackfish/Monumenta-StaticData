@@ -582,6 +582,12 @@
         "name": "Thelegend001bs Greyskull Spellcaster"
       }
     ],
+    "Guardian Angel": [
+      {
+        "uuid": "a850c852-9b45-4ad1-a9e6-94bf7ea50596",
+        "name": "Xchocolatas"
+      }
+    ],
     "Harmonic Cap": [
       {
         "uuid": "3e654253-fedc-4e0d-aa89-df662a659c6e",
@@ -735,6 +741,11 @@
     ],
     "Ire of the Gods": [
       {
+        "uuid": "3698e656-8699-498c-ad92-1c090c8287c5",
+        "name": "Fezzics",
+        "itemType": "crossbow"
+      },
+      {
         "uuid": "c533926d-8c02-4dbf-91e8-268e66aaecca",
         "name": "Laapsaps",
         "itemType": "crossbow"
@@ -761,6 +772,11 @@
       {
         "uuid": "99490dcb-f99b-487e-9dcb-7fdfadb54f88",
         "name": "Lucilites",
+        "itemType": "shield"
+      },
+      {
+        "uuid": "aa7d0845-bd6b-4e9c-9190-f2629e525db4",
+        "name": "Poythress",
         "itemType": "shield"
       },
       {
@@ -919,12 +935,20 @@
     ],
     "Mountain's Dew": [
       {
+        "uuid": "7b3ce6c4-abc5-464a-bea9-a6285b59c851",
+        "name": "Chooz Mountains Dew"
+      },
+      {
         "uuid": "f055173c-1eea-40b0-b517-e2dd42ae5cdd",
         "name": "Emmyyxoxo Mountains Dew"
       },
       {
         "uuid": "75020851-9667-4af8-aa83-895e516e6c73",
         "name": "Felinkaas Mountains Dew"
+      },
+      {
+        "uuid": "ce6ccdf2-30b8-47ce-9582-bf8264f57973",
+        "name": "I Vuken I Mountains Dew"
       },
       {
         "uuid": "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d",
@@ -1026,6 +1050,14 @@
         "name": "Kios Plague Bearers Head"
       },
       {
+        "uuid": "ebe798c5-f94d-4b5a-af35-00af435226af",
+        "name": "Paperboxs Plague Head"
+      },
+      {
+        "uuid": "689a0340-58fd-4e34-97f5-823216157437",
+        "name": "Qweun Plague Head"
+      },
+      {
         "uuid": "dc5f8802-eeab-43fc-86ea-39b850ea4e84",
         "name": "Slyyams Plague Bearers Head"
       }
@@ -1101,6 +1133,14 @@
       {
         "uuid": "52b101ec-c945-433f-bd1a-0c20d631166c",
         "name": "Kios Plague Bearers Head"
+      },
+      {
+        "uuid": "ebe798c5-f94d-4b5a-af35-00af435226af",
+        "name": "Paperboxs Plague Head"
+      },
+      {
+        "uuid": "689a0340-58fd-4e34-97f5-823216157437",
+        "name": "Qweun Plague Head"
       },
       {
         "uuid": "dc5f8802-eeab-43fc-86ea-39b850ea4e84",
@@ -1484,6 +1524,11 @@
     ],
     "Truest North": [
       {
+        "uuid": "3e09636a-ee43-419a-b2b3-e04709b7fec3",
+        "name": "9tex",
+        "itemType": "compass"
+      },
+      {
         "uuid": "762b3203-5c3c-4731-b192-79e87d7d566f",
         "name": "Airtankcat"
       },
@@ -1501,6 +1546,10 @@
         "uuid": "9922aae8-ec9c-4866-9cd6-6b7a22bd865a",
         "name": "H4ikiris",
         "itemType": "compass"
+      },
+      {
+        "uuid": "a4fc102c-1889-4d2b-b7ac-be2a37356c1a",
+        "name": "Moxiangbeis"
       },
       {
         "uuid": "0f4cd590-1356-4742-bdda-693e73bdfe41",
