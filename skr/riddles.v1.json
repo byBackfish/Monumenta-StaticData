@@ -4,7 +4,9 @@
     {
       "id": "PORT_MANTEAU_FISH",
       "displayName": "Port Manteau Fish",
-      "triggers": ["Below the tail of the Fish is a silently fading silvergate."],
+      "triggers": [
+        "Below the tail of the Fish is a silently fading silvergate."
+      ],
       "x": -458,
       "y": 30,
       "z": -869,
@@ -13,7 +15,9 @@
     {
       "id": "GALENGARDE_PATH",
       "displayName": "Galengarde Path",
-      "triggers": ["Along the path to the mighty city of Galengarde, an enshrined warped mushroom hides a deeper path."],
+      "triggers": [
+        "Along the path to the mighty city of Galengarde, an enshrined warped mushroom hides a deeper path."
+      ],
       "x": -458,
       "y": 59,
       "z": -766,
@@ -22,7 +26,9 @@
     {
       "id": "PORT_SIGNPOST",
       "displayName": "Port Signpost",
-      "triggers": ["A signpost near the Port points two ways. Ignore them both and seek the spores nearby that have grown over the Silvergate you seek."],
+      "triggers": [
+        "A signpost near the Port points two ways. Ignore them both and seek the spores nearby that have grown over the Silvergate you seek."
+      ],
       "x": -521,
       "y": 52,
       "z": -751,
@@ -31,7 +37,9 @@
     {
       "id": "GALENGARDE_BELL",
       "displayName": "Galengarde Bell",
-      "triggers": ["Something about this Silvergate must have drawn the Dichen to build a tall bell tower around it."],
+      "triggers": [
+        "Something about this Silvergate must have drawn the Dichen to build a tall bell tower around it."
+      ],
       "x": -233,
       "y": 104,
       "z": -577,
@@ -40,7 +48,9 @@
     {
       "id": "WITCH_VILLAGE",
       "displayName": "Witch Village",
-      "triggers": ["Once a village for witches, now abandoned in the shadow of the Tree of Life. This fountain holds the secret."],
+      "triggers": [
+        "Once a village for witches, now abandoned in the shadow of the Tree of Life. This fountain holds the secret."
+      ],
       "x": -475,
       "y": 98,
       "z": -274,
@@ -49,7 +59,9 @@
     {
       "id": "VIBRANT_HOLLOW",
       "displayName": "Vibrant Hollow",
-      "triggers": ["Once a settlement for the Dichen, now filled with toxic spores, a gate has been grown over by a towering mushroom that can still be contacted."],
+      "triggers": [
+        "Once a settlement for the Dichen, now filled with toxic spores, a gate has been grown over by a towering mushroom that can still be contacted."
+      ],
       "x": -480,
       "y": 25,
       "z": -634,
@@ -58,7 +70,9 @@
     {
       "id": "BASTILLE_PASSAGE",
       "displayName": "Bastille Passage",
-      "triggers": ["Where watery passage exits near the Bastille, a small structure lies, overgrown by berries. It holds the way."],
+      "triggers": [
+        "Where watery passage exits near the Bastille, a small structure lies, overgrown by berries. It holds the way."
+      ],
       "x": -235,
       "y": 66,
       "z": -487,
@@ -67,7 +81,9 @@
     {
       "id": "CHANTERELLE_TREE",
       "displayName": "Chanterelle Tree",
-      "triggers": ["A mighty fallen tree provides passage deeper into spore-infested territory. Seek where the spiders call home."],
+      "triggers": [
+        "A mighty fallen tree provides passage deeper into spore-infested territory. Seek where the spiders call home."
+      ],
       "x": -333,
       "y": 99,
       "z": -412,
@@ -76,7 +92,9 @@
     {
       "id": "AMANITA_STATUE",
       "displayName": "Amanita Statue",
-      "triggers": ["Not far from the Mycelian territory stands a spear-wielding statue with a secret."],
+      "triggers": [
+        "Not far from the Mycelian territory stands a spear-wielding statue with a secret."
+      ],
       "x": -368,
       "y": 93,
       "z": -336,
@@ -97,7 +115,9 @@
     {
       "id": "LOCUM_TOTEM",
       "displayName": "Locum Totem",
-      "triggers": ["A totem for the Porphyry was once a pathway walked by many. It can be again if you can find it."],
+      "triggers": [
+        "A totem for the Porphyry was once a pathway walked by many. It can be again if you can find it."
+      ],
       "x": -582,
       "y": 35,
       "z": -565,
@@ -106,7 +126,9 @@
     {
       "id": "BEWITCHED_CHAPEL",
       "displayName": "Bewitched Chapel",
-      "triggers": ["Where bewitching magic swirls dangerously, seek the chapel that offers no harm. Here a path awaits the seeker."],
+      "triggers": [
+        "Where bewitching magic swirls dangerously, seek the chapel that offers no harm. Here a path awaits the seeker."
+      ],
       "x": -690,
       "y": 119,
       "z": -161,
@@ -115,7 +137,9 @@
     {
       "id": "MUSHROOM_BAR",
       "displayName": "Mushroom Bar",
-      "triggers": ["Taking the wrong seat in the bar within a mushroom might take you somewhere much further than expected."],
+      "triggers": [
+        "Taking the wrong seat in the bar within a mushroom might take you somewhere much further than expected."
+      ],
       "x": -422,
       "y": 106,
       "z": -554,
@@ -124,7 +148,9 @@
     {
       "id": "SOUTHERN_AQUEDUCT",
       "displayName": "Southern Aqueduct",
-      "triggers": ["Near hanging flowers and bowing trees, one might gaze upon Galengarde's Southern aqueduct on this overgrown structure and seek a path."],
+      "triggers": [
+        "Near hanging flowers and bowing trees, one might gaze upon Galengarde's Southern aqueduct on this overgrown structure and seek a path."
+      ],
       "x": -380,
       "y": 65,
       "z": -545,
@@ -133,7 +159,9 @@
     {
       "id": "SWORD_TREE_WATER",
       "displayName": "Sword Tree Water",
-      "triggers": ["Nearby, a mighty sword stands tall. But here, one might seek shelter below a tree contained by water and surrounded by fungi."],
+      "triggers": [
+        "Nearby, a mighty sword stands tall. But here, one might seek shelter below a tree contained by water and surrounded by fungi."
+      ],
       "x": -209,
       "y": 73,
       "z": -300,
@@ -142,7 +170,9 @@
     {
       "id": "FISHING_VESSEL",
       "displayName": "Fishing Vessel",
-      "triggers": ["Within sight of a silent fishing vessel, the Porphyry's sacred grounds hold a passage elsewhere."],
+      "triggers": [
+        "Within sight of a silent fishing vessel, the Porphyry's sacred grounds hold a passage elsewhere."
+      ],
       "x": -654,
       "y": 38,
       "z": -694,
@@ -151,7 +181,9 @@
     {
       "id": "HEX_TREE",
       "displayName": "Hex Tree",
-      "triggers": ["Crystallized magic swirls wild in the presence of the Hex and the Tree of Life together. That magic might whisk one away."],
+      "triggers": [
+        "Crystallized magic swirls wild in the presence of the Hex and the Tree of Life together. That magic might whisk one away."
+      ],
       "x": -569,
       "y": 111,
       "z": -255,
@@ -172,7 +204,9 @@
     {
       "id": "LILYPAD_FLOWER",
       "displayName": "Lilypad Flower",
-      "triggers": ["A blooming flower atop a grown lilypad on the west shore marks the pathway to the beyond."],
+      "triggers": [
+        "A blooming flower atop a grown lilypad on the west shore marks the pathway to the beyond."
+      ],
       "x": -748,
       "y": 31,
       "z": -442,
@@ -181,7 +215,9 @@
     {
       "id": "OCEAN_GROTTO",
       "displayName": "Ocean Grotto",
-      "triggers": ["Nearby, a mighty sword stands tall. But here, a view upon the ocean stands close to a wooded and crystallized grotto with a gate yet unseen."],
+      "triggers": [
+        "Nearby, a mighty sword stands tall. But here, a view upon the ocean stands close to a wooded and crystallized grotto with a gate yet unseen."
+      ],
       "x": -172,
       "y": 72,
       "z": -280,
@@ -202,7 +238,9 @@
     {
       "id": "PELIAS_SOLDIERS",
       "displayName": "Pelias Soldiers",
-      "triggers": ["Antium's smoldering embers hide a passage where soldiers rest."],
+      "triggers": [
+        "Antium's smoldering embers hide a passage where soldiers rest."
+      ],
       "x": -439,
       "y": 175,
       "z": -95,
@@ -211,7 +249,9 @@
     {
       "id": "VEILRIPPER_RACETRACK",
       "displayName": "Veilripper Racetrack",
-      "triggers": ["Betwixt Antium's mighty cathedral and worn racetrack, a gate has faded to just beyond view."],
+      "triggers": [
+        "Betwixt Antium's mighty cathedral and worn racetrack, a gate has faded to just beyond view."
+      ],
       "x": -334,
       "y": 181,
       "z": 63,
@@ -220,7 +260,9 @@
     {
       "id": "SILVIC_QUARRY",
       "displayName": "Silvic Quarry",
-      "triggers": ["Once a mighty tree near a shade-infested quarry, it still retains its passage to somewhere beyond."],
+      "triggers": [
+        "Once a mighty tree near a shade-infested quarry, it still retains its passage to somewhere beyond."
+      ],
       "x": -523,
       "y": 182,
       "z": -60,
@@ -229,7 +271,9 @@
     {
       "id": "OLD_ANTIUM_FORGE",
       "displayName": "Old Antium Forge",
-      "triggers": ["Where shades still prowl, a blacksmith has abandoned his forge and a path remains unseen."],
+      "triggers": [
+        "Where shades still prowl, a blacksmith has abandoned his forge and a path remains unseen."
+      ],
       "x": -479,
       "y": 179,
       "z": 27,
@@ -238,7 +282,9 @@
     {
       "id": "SEREBRIAN_OUTSIDE",
       "displayName": "Serebrian Outside",
-      "triggers": ["Outside of the Keep, although not quite yet upon the Serebrian Bridge is a tree with a path that goes deeper than any roots."],
+      "triggers": [
+        "Outside of the Keep, although not quite yet upon the Serebrian Bridge is a tree with a path that goes deeper than any roots."
+      ],
       "x": -447,
       "y": 176,
       "z": 318,
@@ -247,7 +293,9 @@
     {
       "id": "SEREBRIAN_SOLDIERS",
       "displayName": "Serebrian Soldiers",
-      "triggers": ["Just upon the Serebrian Bridge stand two soldiers, watching the moon rise. Stand between them and the way shall open."],
+      "triggers": [
+        "Just upon the Serebrian Bridge stand two soldiers, watching the moon rise. Stand between them and the way shall open."
+      ],
       "x": -377,
       "y": 179,
       "z": 406,
@@ -256,7 +304,9 @@
     {
       "id": "NADIR_DOME",
       "displayName": "Nadir Dome",
-      "triggers": ["An unknowable domed structure near a twisted place where ocean touches emptiness below offers a path to somewhere else."],
+      "triggers": [
+        "An unknowable domed structure near a twisted place where ocean touches emptiness below offers a path to somewhere else."
+      ],
       "x": 38,
       "y": 46,
       "z": 769,
@@ -265,7 +315,9 @@
     {
       "id": "NADIR_WATCHTOWER",
       "displayName": "Nadir Watchtower",
-      "triggers": ["A silent watchtower stands alone next to the twisted, unknowable remnants of an isle that was once captured."],
+      "triggers": [
+        "A silent watchtower stands alone next to the twisted, unknowable remnants of an isle that was once captured."
+      ],
       "x": -137,
       "y": 37,
       "z": 641,
@@ -286,7 +338,9 @@
     {
       "id": "CLOCK_TOWER_ALTAR",
       "displayName": "Clock Tower Altar",
-      "triggers": ["A temple built to house enchanted waters rests by a ledge, admiring the mighty clock tower. Let it not distract you, for it is the tiny altar that shall reveal the path."],
+      "triggers": [
+        "A temple built to house enchanted waters rests by a ledge, admiring the mighty clock tower. Let it not distract you, for it is the tiny altar that shall reveal the path."
+      ],
       "x": 241,
       "y": 132,
       "z": 860,
@@ -295,7 +349,9 @@
     {
       "id": "FARAWAY_BEACON",
       "displayName": "Faraway Beacon",
-      "triggers": ["Gaze from a ledge above onto the twisted structure that serves as the final reminder of a mighty battle near the great bridge. Nearby lies the flame of a faraway beacon."],
+      "triggers": [
+        "Gaze from a ledge above onto the twisted structure that serves as the final reminder of a mighty battle near the great bridge. Nearby lies the flame of a faraway beacon."
+      ],
       "x": -36,
       "y": 117,
       "z": 817,
@@ -304,7 +360,9 @@
     {
       "id": "AMETHYST_BANNER",
       "displayName": "Amethyst Banner",
-      "triggers": ["In fields of amethyst, a banner hangs tattered, marking a site of great importance for your search."],
+      "triggers": [
+        "In fields of amethyst, a banner hangs tattered, marking a site of great importance for your search."
+      ],
       "x": 129,
       "y": 139,
       "z": 1153,
@@ -313,7 +371,9 @@
     {
       "id": "STARS_GIFTS",
       "displayName": "Stars Gifts",
-      "triggers": ["Turn away from the Stars' gifts and instead seek a hidden gate below the edge."],
+      "triggers": [
+        "Turn away from the Stars' gifts and instead seek a hidden gate below the edge."
+      ],
       "x": 55,
       "y": 107,
       "z": 1443,
@@ -322,7 +382,9 @@
     {
       "id": "ANCIENT_AQUEDUCT",
       "displayName": "Ancient Aqueduct",
-      "triggers": ["An ancient aqueduct once carried water across the Serebrian isle. Now the crumbling edge reveals a fading Silvergate."],
+      "triggers": [
+        "An ancient aqueduct once carried water across the Serebrian isle. Now the crumbling edge reveals a fading Silvergate."
+      ],
       "x": 139,
       "y": 197,
       "z": 1432,
@@ -331,7 +393,9 @@
     {
       "id": "SEREBRIAN_CITADEL_KNIGHTS",
       "displayName": "Serebrian Citadel Knights",
-      "triggers": ["Two knights bear the cloth of the Serebrian Citadel, overlooking the mighty Silvergate. A smaller one lies between the two, barely glimmering."],
+      "triggers": [
+        "Two knights bear the cloth of the Serebrian Citadel, overlooking the mighty Silvergate. A smaller one lies between the two, barely glimmering."
+      ],
       "x": 44,
       "y": 212,
       "z": 1070,
@@ -340,7 +404,9 @@
     {
       "id": "FRACTURED_TREE",
       "displayName": "Fractured Tree",
-      "triggers": ["A boon to a fractured Tree of Life hides passage to something deeper. Inside the passage, a platform will take new shape as you approach."],
+      "triggers": [
+        "A boon to a fractured Tree of Life hides passage to something deeper. Inside the passage, a platform will take new shape as you approach."
+      ],
       "x": 234,
       "y": 133,
       "z": 915,
@@ -349,7 +415,9 @@
     {
       "id": "EMPEROR_GAZE",
       "displayName": "Emperor Gaze",
-      "triggers": ["A blighted ledge overlooks a blighted tree where no other corruption spreads, in the shadow of the Emperor's gaze."],
+      "triggers": [
+        "A blighted ledge overlooks a blighted tree where no other corruption spreads, in the shadow of the Emperor's gaze."
+      ],
       "x": 100,
       "y": 185,
       "z": 822,
@@ -358,7 +426,9 @@
     {
       "id": "LORDS_VISAGE",
       "displayName": "Lords Visage",
-      "triggers": ["Gaze upon the Lord's Visage then seek the way forward behind his presence."],
+      "triggers": [
+        "Gaze upon the Lord's Visage then seek the way forward behind his presence."
+      ],
       "x": 130,
       "y": 213,
       "z": 868,
@@ -367,7 +437,9 @@
     {
       "id": "PUMPKIN_ALTAR",
       "displayName": "Pumpkin Altar",
-      "triggers": ["Deep under the starblight, pumpkins sprout in twisting tunnels. Seek a tiny altar that will open to more, but beware: if you find an unfamiliar corpse, you've gone too far."],
+      "triggers": [
+        "Deep under the starblight, pumpkins sprout in twisting tunnels. Seek a tiny altar that will open to more, but beware: if you find an unfamiliar corpse, you've gone too far."
+      ],
       "x": 105,
       "y": 98,
       "z": 941,
@@ -376,7 +448,9 @@
     {
       "id": "PUMPKIN_VINES",
       "displayName": "Pumpkin Vines",
-      "triggers": ["In the sunless caves deep under the starblight, gourds grow unhindered in the stale air, their twisting vines unnaturally crumbling away rock and stone to make passage."],
+      "triggers": [
+        "In the sunless caves deep under the starblight, gourds grow unhindered in the stale air, their twisting vines unnaturally crumbling away rock and stone to make passage."
+      ],
       "x": 65,
       "y": 105,
       "z": 935,
@@ -385,7 +459,9 @@
     {
       "id": "SEREBRIAN_CRYPTS",
       "displayName": "Serebrian Crypts",
-      "triggers": ["A coffin within hidden Serebrian crypts opens not to the wail of the dead, but a pathway to somewhere else."],
+      "triggers": [
+        "A coffin within hidden Serebrian crypts opens not to the wail of the dead, but a pathway to somewhere else."
+      ],
       "x": 234,
       "y": 89,
       "z": 905,

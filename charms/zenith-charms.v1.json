@@ -1,1558 +1,1532 @@
 ﻿{
-    "schemaVersion":  1,
-    "fallbackItemId":  "minecraft:amethyst_shard",
-    "budgetByCp":  [
-                       2,
-                       4,
-                       7,
-                       11,
-                       16
-                   ],
-    "rarityHexColors":  [
-                            "#9F929C",
-                            "#70BC6D",
-                            "#705ECA",
-                            "#CD5ECA",
-                            "#E49B20"
-                        ],
-    "rarityBudgetMultipliers":  [
-                                    2,
-                                    3,
-                                    4,
-                                    5,
-                                    6
-                                ],
-    "charmTypeFactors":  {
-                             "ABILITY":  1.0,
-                             "TREE":  1.35,
-                             "WILDCARD":  1.8
-                         },
-    "effectRarityBudgets":  {
-                                "Negative Legendary":  15,
-                                "Negative Epic":  13,
-                                "Negative Rare":  10,
-                                "Negative Uncommon":  7,
-                                "Negative Common":  4,
-                                "Common":  -5,
-                                "Uncommon":  -8,
-                                "Rare":  -11,
-                                "Epic":  -14,
-                                "Legendary":  -16
-                            },
-    "wildcardTreeCapChances":  [
-                                   0,
-                                   50,
-                                   30,
-                                   12,
-                                   5,
-                                   2,
-                                   1
-                               ],
-    "singleAbilityExcludedAbilities":  [
-                                           "Aeromancy",
-                                           "Bramble Shell",
-                                           "Brutalize",
-                                           "Bulwark",
-                                           "Dark Combos",
-                                           "Deadly Strike",
-                                           "Dethroner",
-                                           "Detonation",
-                                           "Dodging",
-                                           "Earthen Combos",
-                                           "Enlightenment",
-                                           "Focused Combos",
-                                           "Frigid Combos",
-                                           "Frozen Domain",
-                                           "Icebreaker",
-                                           "One with the Wind",
-                                           "Primordial Mastery",
-                                           "Pyromania",
-                                           "Rejuvenation",
-                                           "Restoring Draft",
-                                           "Shadow Slam",
-                                           "Sharpshooter",
-                                           "Skyhook",
-                                           "Soothing Combos",
-                                           "Split Arrow",
-                                           "Sundrops",
-                                           "Toughness",
-                                           "Volcanic Combos",
-                                           "Windswept Combos"
-                                       ],
-    "nounItems":  {
-                      "trinket":  "minecraft:wooden_sword",
-                      "bauble":  "minecraft:gray_dye",
-                      "charm":  "minecraft:light_gray_dye",
-                      "bangle":  "minecraft:red_dye",
-                      "boon":  "minecraft:pink_dye",
-                      "broach":  "minecraft:white_dye",
-                      "band":  "minecraft:lime_dye",
-                      "sundial":  "minecraft:clock",
-                      "crown":  "minecraft:blaze_powder",
-                      "bijou":  "minecraft:gold_ingot",
-                      "bead":  "minecraft:yellow_dye",
-                      "armilla":  "minecraft:sunflower",
-                      "aegis":  "minecraft:raw_gold",
-                      "curio":  "minecraft:shears",
-                      "bracers":  "minecraft:brick",
-                      "cloak":  "minecraft:rabbit_hide",
-                      "codex":  "minecraft:book",
-                      "blade":  "minecraft:iron_sword",
-                      "chalk":  "minecraft:bone",
-                      "quiver":  "minecraft:leather",
-                      "catalyst":  "minecraft:blaze_rod",
-                      "cape":  "minecraft:leather_horse_armor",
-                      "icicle":  "minecraft:light_blue_dye",
-                      "memento":  "minecraft:spyglass",
-                      "relic":  "minecraft:magma_cream",
-                      "talisman":  "minecraft:ghast_tear",
-                      "amulet":  "minecraft:rabbit_foot",
-                      "ornament":  "minecraft:slime_ball",
-                      "diadem":  "minecraft:purple_dye",
-                      "sheath":  "minecraft:pointed_dripstone",
-                      "lavaliere":  "minecraft:orange_dye",
-                      "jewel":  "minecraft:diamond",
-                      "chain":  "minecraft:fishing_rod",
-                      "tome":  "minecraft:enchanted_book",
-                      "gem":  "minecraft:emerald",
-                      "staff":  "minecraft:stick",
-                      "scroll":  "minecraft:skull_banner_pattern",
-                      "medallion":  "minecraft:sunflower",
-                      "tablet":  "minecraft:brown_dye",
-                      "scepter":  "minecraft:blaze_rod",
-                      "leaf":  "minecraft:green_dye",
-                      "vial":  "minecraft:magenta_dye",
-                      "vessel":  "minecraft:honey_bottle",
-                      "whistle":  "minecraft:goat_horn",
-                      "compass":  "minecraft:recovery_compass",
-                      "shard":  "minecraft:echo_shard",
-                      "rose":  "minecraft:wither_rose",
-                      "wart":  "minecraft:nether_wart",
-                      "orb":  "minecraft:clay_ball",
-                      "ring":  "minecraft:gold_nugget",
-                      "ingot":  "minecraft:iron_ingot",
-                      "ember":  "minecraft:redstone_torch",
-                      "ice":  "minecraft:ice",
-                      "dagger":  "minecraft:netherite_sword",
-                      "ammunition":  "minecraft:gunpowder",
-                      "wings":  "minecraft:phantom_membrane"
-                  },
-    "adjectives":  [
-                       {
-                           "name":  "Icy",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Heavy",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Radiant",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Pulsing",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Eerie",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Bleak",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Shadowed",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Umbral",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Tumultuous",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Swirling",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Brisk",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Wild",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Flowing",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Raucous",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Irascible",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Bloody",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Burnished",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Burning",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Scorched",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Bitter",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Frigid",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Boreal",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Polar",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Crisp",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Robust",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Sturdy",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Rugged",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Vital",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Stout",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Honorable",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Bright",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Shining",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Gleaming",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Clear",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Brutal",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Hardened",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Ruthless",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Sharp",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Joshua\u0027s",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Ardent",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Blazing",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Boiling",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Incandescent",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Candent",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Fervent",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Sizzling",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Torrid",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Infernal",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Smoky",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Steaming",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Cloudy",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Misty",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Murky",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Grave",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Dismal",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Perilous",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Grim",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Nightmarish",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Cryptic",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Brilliant",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Dazzling",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Glorious",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Gracious",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Superb",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Stunning",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Sunny",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Munificent",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Luminous",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Lambent",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Blustery",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Gusty",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Stormy",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Breezy",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Swift",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Alacritous",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Fleet",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Nimble",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Rapid",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Winged",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Tough",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Strong",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Rustic",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Crushing",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Thick",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Muddy",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Dense",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Hefty",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Iron",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Metallic",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Proficient",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Precise",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Accurate",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Acute",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Pointed",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Gritty",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Arctic",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Glacial",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Freezing",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Cryogenic",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Fragile",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Powdered",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Melting",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Reflective",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Heroic",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Majestic",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Mythic",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Celestial",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Astral",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Mittens\u0027",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Garrulous",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Sublime",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Mystic",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Weird",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Bizarre",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Multicolored",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Cluttered",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Phenomenal",
-                           "tree":  null
-                       },
-                       {
-                           "name":  "Glowing",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Sparkling",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Valiant",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Righteous",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Virtuous",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Sacred",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Saint\u0027s",
-                           "tree":  "DAWNBRINGER"
-                       },
-                       {
-                           "name":  "Rocky",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Stalwart",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Reinforced",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Monumental",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Chiseled",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Golem\u0027s",
-                           "tree":  "EARTHBOUND"
-                       },
-                       {
-                           "name":  "Igneous",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Fiery",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Defiant",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Energized",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Warm",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Demon\u0027s",
-                           "tree":  "FLAMECALLER"
-                       },
-                       {
-                           "name":  "Chilly",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Frosted",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Shivering",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Snowy",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Cold",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Wendigo\u0027s",
-                           "tree":  "FROSTBORN"
-                       },
-                       {
-                           "name":  "Dark",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Haunted",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Cursed",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Faded",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Ghostly",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Phantom\u0027s",
-                           "tree":  "SHADOWDANCER"
-                       },
-                       {
-                           "name":  "Upgraded",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Augmented",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Argent",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Mechanical",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Automated",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Prisoner\u0027s",
-                           "tree":  "STEELSAGE"
-                       },
-                       {
-                           "name":  "Ethereal",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Speedy",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Thin",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Echoing",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Illusory",
-                           "tree":  "WINDWALKER"
-                       },
-                       {
-                           "name":  "Sprite\u0027s",
-                           "tree":  "WINDWALKER"
-                       }
-                   ],
-    "nounItemNames":  [
-                          {
-                              "name":  "Trinket",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Bauble",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Charm",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Bangle",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Boon",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Broach",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Band",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Sundial",
-                              "tree":  "DAWNBRINGER"
-                          },
-                          {
-                              "name":  "Crown",
-                              "tree":  "FROSTBORN"
-                          },
-                          {
-                              "name":  "Bijou",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Bead",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Armilla",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Aegis",
-                              "tree":  "EARTHBOUND"
-                          },
-                          {
-                              "name":  "Curio",
-                              "tree":  "STEELSAGE"
-                          },
-                          {
-                              "name":  "Bracers",
-                              "tree":  "EARTHBOUND"
-                          },
-                          {
-                              "name":  "Cloak",
-                              "tree":  "SHADOWDANCER"
-                          },
-                          {
-                              "name":  "Codex",
-                              "tree":  "DAWNBRINGER"
-                          },
-                          {
-                              "name":  "Blade",
-                              "tree":  "SHADOWDANCER"
-                          },
-                          {
-                              "name":  "Chalk",
-                              "tree":  "FLAMECALLER"
-                          },
-                          {
-                              "name":  "Quiver",
-                              "tree":  "STEELSAGE"
-                          },
-                          {
-                              "name":  "Catalyst",
-                              "tree":  "FLAMECALLER"
-                          },
-                          {
-                              "name":  "Cape",
-                              "tree":  "WINDWALKER"
-                          },
-                          {
-                              "name":  "Icicle",
-                              "tree":  "FROSTBORN"
-                          },
-                          {
-                              "name":  "Memento",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Relic",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Talisman",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Amulet",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Ornament",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Diadem",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Sheath",
-                              "tree":  "STEELSAGE"
-                          },
-                          {
-                              "name":  "Lavaliere",
-                              "tree":  "FLAMECALLER"
-                          },
-                          {
-                              "name":  "Jewel",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Chain",
-                              "tree":  "STEELSAGE"
-                          },
-                          {
-                              "name":  "Tome",
-                              "tree":  "FROSTBORN"
-                          },
-                          {
-                              "name":  "Gem",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Staff",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Scroll",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Medallion",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Tablet",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Scepter",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Leaf",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Vial",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Vessel",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Whistle",
-                              "tree":  "WINDWALKER"
-                          },
-                          {
-                              "name":  "Compass",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Shard",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Rose",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Wart",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Orb",
-                              "tree":  null
-                          },
-                          {
-                              "name":  "Ring",
-                              "tree":  "DAWNBRINGER"
-                          },
-                          {
-                              "name":  "Ingot",
-                              "tree":  "EARTHBOUND"
-                          },
-                          {
-                              "name":  "Ember",
-                              "tree":  "FLAMECALLER"
-                          },
-                          {
-                              "name":  "Ice",
-                              "tree":  "FROSTBORN"
-                          },
-                          {
-                              "name":  "Dagger",
-                              "tree":  "SHADOWDANCER"
-                          },
-                          {
-                              "name":  "Ammunition",
-                              "tree":  "STEELSAGE"
-                          },
-                          {
-                              "name":  "Wings",
-                              "tree":  "WINDWALKER"
-                          }
-                      ],
-    "nounConcepts":  [
-                         {
-                             "name":  "Power",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Flame",
-                             "tree":  "FLAMECALLER"
-                         },
-                         {
-                             "name":  "Light",
-                             "tree":  "DAWNBRINGER"
-                         },
-                         {
-                             "name":  "the Hunt",
-                             "tree":  "STEELSAGE"
-                         },
-                         {
-                             "name":  "Fear",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Terror",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Wonder",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Alarm",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Dread",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Death",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Panic",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Demons",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Influence",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Might",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Potency",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Strength",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Dominion",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Supremacy",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Control",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Direction",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Guidance",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Command",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Awe",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Marvel",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Fascination",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Miracles",
-                             "tree":  "DAWNBRINGER"
-                         },
-                         {
-                             "name":  "Remedies",
-                             "tree":  "DAWNBRINGER"
-                         },
-                         {
-                             "name":  "Mending",
-                             "tree":  "DAWNBRINGER"
-                         },
-                         {
-                             "name":  "Healing",
-                             "tree":  "DAWNBRINGER"
-                         },
-                         {
-                             "name":  "Restoration",
-                             "tree":  "DAWNBRINGER"
-                         },
-                         {
-                             "name":  "Panacea",
-                             "tree":  "DAWNBRINGER"
-                         },
-                         {
-                             "name":  "Recovery",
-                             "tree":  "DAWNBRINGER"
-                         },
-                         {
-                             "name":  "the Cure",
-                             "tree":  "DAWNBRINGER"
-                         },
-                         {
-                             "name":  "Tracking",
-                             "tree":  "STEELSAGE"
-                         },
-                         {
-                             "name":  "Pursuit",
-                             "tree":  "STEELSAGE"
-                         },
-                         {
-                             "name":  "Archery",
-                             "tree":  "STEELSAGE"
-                         },
-                         {
-                             "name":  "Bowmanship",
-                             "tree":  "STEELSAGE"
-                         },
-                         {
-                             "name":  "the Deadeye",
-                             "tree":  "STEELSAGE"
-                         },
-                         {
-                             "name":  "Fletching",
-                             "tree":  "STEELSAGE"
-                         },
-                         {
-                             "name":  "Metal",
-                             "tree":  "STEELSAGE"
-                         },
-                         {
-                             "name":  "Silver",
-                             "tree":  "STEELSAGE"
-                         },
-                         {
-                             "name":  "Alloy",
-                             "tree":  "STEELSAGE"
-                         },
-                         {
-                             "name":  "Inferno",
-                             "tree":  "FLAMECALLER"
-                         },
-                         {
-                             "name":  "Radiation",
-                             "tree":  "FLAMECALLER"
-                         },
-                         {
-                             "name":  "Bonfires",
-                             "tree":  "FLAMECALLER"
-                         },
-                         {
-                             "name":  "Misery",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Suffering",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Hellfire",
-                             "tree":  "FLAMECALLER"
-                         },
-                         {
-                             "name":  "Hellspawn",
-                             "tree":  "FLAMECALLER"
-                         },
-                         {
-                             "name":  "Torture",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Combustion",
-                             "tree":  "FLAMECALLER"
-                         },
-                         {
-                             "name":  "Burning",
-                             "tree":  "FLAMECALLER"
-                         },
-                         {
-                             "name":  "Incineration",
-                             "tree":  "FLAMECALLER"
-                         },
-                         {
-                             "name":  "Grounding",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Soil",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Terrain",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Dust",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Muck",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Filth",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Rubble",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Debris",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Nature",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Creation",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Environment",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Temperament",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Essence",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Fortitude",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Resilience",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Perseverance",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Frost",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Sleet",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Snow",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Chill",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Tundra",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Taiga",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Knowledge",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Wisdom",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Understanding",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Stamina",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Composure",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Tolerance",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Serenity",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Resignation",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Stoicism",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Serendipity",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Discovery",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Breeze",
-                             "tree":  "WINDWALKER"
-                         },
-                         {
-                             "name":  "Gusts",
-                             "tree":  "WINDWALKER"
-                         },
-                         {
-                             "name":  "Storm",
-                             "tree":  "WINDWALKER"
-                         },
-                         {
-                             "name":  "Whirlwind",
-                             "tree":  "WINDWALKER"
-                         },
-                         {
-                             "name":  "Force",
-                             "tree":  "WINDWALKER"
-                         },
-                         {
-                             "name":  "Gales",
-                             "tree":  "WINDWALKER"
-                         },
-                         {
-                             "name":  "Hurricanes",
-                             "tree":  "WINDWALKER"
-                         },
-                         {
-                             "name":  "Cyclones",
-                             "tree":  "WINDWALKER"
-                         },
-                         {
-                             "name":  "Tempest",
-                             "tree":  "WINDWALKER"
-                         },
-                         {
-                             "name":  "Blizzard",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Conquest",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Victory",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Triumph",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Glory",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Vindication",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Merit",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Compassion",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Loyalty",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Persistence",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Humor",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Courage",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Bravery",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Assistance",
-                             "tree":  "DAWNBRINGER"
-                         },
-                         {
-                             "name":  "Fortune",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Prosperity",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Bounty",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Wealth",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Arrogance",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Confusion",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Persuasion",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Lust",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Gluttony",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Greed",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Sloth",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Wrath",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Envy",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Pride",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "the Stars",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "the Depths",
-                             "tree":  null
-                         },
-                         {
-                             "name":  "Summer",
-                             "tree":  "FLAMECALLER"
-                         },
-                         {
-                             "name":  "Winter",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Autumn",
-                             "tree":  "WINDWALKER"
-                         },
-                         {
-                             "name":  "Spring",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Medicine",
-                             "tree":  "DAWNBRINGER"
-                         },
-                         {
-                             "name":  "Dirt",
-                             "tree":  "EARTHBOUND"
-                         },
-                         {
-                             "name":  "Pyromania",
-                             "tree":  "FLAMECALLER"
-                         },
-                         {
-                             "name":  "Stillness",
-                             "tree":  "FROSTBORN"
-                         },
-                         {
-                             "name":  "Regicide",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Night",
-                             "tree":  "SHADOWDANCER"
-                         },
-                         {
-                             "name":  "Artillery",
-                             "tree":  "STEELSAGE"
-                         },
-                         {
-                             "name":  "the Wind",
-                             "tree":  "WINDWALKER"
-                         }
-                     ]
+  "schemaVersion": 1,
+  "fallbackItemId": "minecraft:amethyst_shard",
+  "budgetByCp": [2, 4, 7, 11, 16],
+  "rarityHexColors": ["#9F929C", "#70BC6D", "#705ECA", "#CD5ECA", "#E49B20"],
+  "rarityBudgetMultipliers": [2, 3, 4, 5, 6],
+  "charmTypeFactors": {
+    "ABILITY": 1.0,
+    "TREE": 1.35,
+    "WILDCARD": 1.8
+  },
+  "effectRarityBudgets": {
+    "Negative Legendary": 15,
+    "Negative Epic": 13,
+    "Negative Rare": 10,
+    "Negative Uncommon": 7,
+    "Negative Common": 4,
+    "Common": -5,
+    "Uncommon": -8,
+    "Rare": -11,
+    "Epic": -14,
+    "Legendary": -16
+  },
+  "wildcardTreeCapChances": [0, 50, 30, 12, 5, 2, 1],
+  "singleAbilityExcludedAbilities": [
+    "Aeromancy",
+    "Bramble Shell",
+    "Brutalize",
+    "Bulwark",
+    "Dark Combos",
+    "Deadly Strike",
+    "Dethroner",
+    "Detonation",
+    "Dodging",
+    "Earthen Combos",
+    "Enlightenment",
+    "Focused Combos",
+    "Frigid Combos",
+    "Frozen Domain",
+    "Icebreaker",
+    "One with the Wind",
+    "Primordial Mastery",
+    "Pyromania",
+    "Rejuvenation",
+    "Restoring Draft",
+    "Shadow Slam",
+    "Sharpshooter",
+    "Skyhook",
+    "Soothing Combos",
+    "Split Arrow",
+    "Sundrops",
+    "Toughness",
+    "Volcanic Combos",
+    "Windswept Combos"
+  ],
+  "nounItems": {
+    "trinket": "minecraft:wooden_sword",
+    "bauble": "minecraft:gray_dye",
+    "charm": "minecraft:light_gray_dye",
+    "bangle": "minecraft:red_dye",
+    "boon": "minecraft:pink_dye",
+    "broach": "minecraft:white_dye",
+    "band": "minecraft:lime_dye",
+    "sundial": "minecraft:clock",
+    "crown": "minecraft:blaze_powder",
+    "bijou": "minecraft:gold_ingot",
+    "bead": "minecraft:yellow_dye",
+    "armilla": "minecraft:sunflower",
+    "aegis": "minecraft:raw_gold",
+    "curio": "minecraft:shears",
+    "bracers": "minecraft:brick",
+    "cloak": "minecraft:rabbit_hide",
+    "codex": "minecraft:book",
+    "blade": "minecraft:iron_sword",
+    "chalk": "minecraft:bone",
+    "quiver": "minecraft:leather",
+    "catalyst": "minecraft:blaze_rod",
+    "cape": "minecraft:leather_horse_armor",
+    "icicle": "minecraft:light_blue_dye",
+    "memento": "minecraft:spyglass",
+    "relic": "minecraft:magma_cream",
+    "talisman": "minecraft:ghast_tear",
+    "amulet": "minecraft:rabbit_foot",
+    "ornament": "minecraft:slime_ball",
+    "diadem": "minecraft:purple_dye",
+    "sheath": "minecraft:pointed_dripstone",
+    "lavaliere": "minecraft:orange_dye",
+    "jewel": "minecraft:diamond",
+    "chain": "minecraft:fishing_rod",
+    "tome": "minecraft:enchanted_book",
+    "gem": "minecraft:emerald",
+    "staff": "minecraft:stick",
+    "scroll": "minecraft:skull_banner_pattern",
+    "medallion": "minecraft:sunflower",
+    "tablet": "minecraft:brown_dye",
+    "scepter": "minecraft:blaze_rod",
+    "leaf": "minecraft:green_dye",
+    "vial": "minecraft:magenta_dye",
+    "vessel": "minecraft:honey_bottle",
+    "whistle": "minecraft:goat_horn",
+    "compass": "minecraft:recovery_compass",
+    "shard": "minecraft:echo_shard",
+    "rose": "minecraft:wither_rose",
+    "wart": "minecraft:nether_wart",
+    "orb": "minecraft:clay_ball",
+    "ring": "minecraft:gold_nugget",
+    "ingot": "minecraft:iron_ingot",
+    "ember": "minecraft:redstone_torch",
+    "ice": "minecraft:ice",
+    "dagger": "minecraft:netherite_sword",
+    "ammunition": "minecraft:gunpowder",
+    "wings": "minecraft:phantom_membrane"
+  },
+  "adjectives": [
+    {
+      "name": "Icy",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Heavy",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Radiant",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Pulsing",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Eerie",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Bleak",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Shadowed",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Umbral",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Tumultuous",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Swirling",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Brisk",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Wild",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Flowing",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Raucous",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Irascible",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Bloody",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Burnished",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Burning",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Scorched",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Bitter",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Frigid",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Boreal",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Polar",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Crisp",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Robust",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Sturdy",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Rugged",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Vital",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Stout",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Honorable",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Bright",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Shining",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Gleaming",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Clear",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Brutal",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Hardened",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Ruthless",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Sharp",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Joshua\u0027s",
+      "tree": null
+    },
+    {
+      "name": "Ardent",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Blazing",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Boiling",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Incandescent",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Candent",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Fervent",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Sizzling",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Torrid",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Infernal",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Smoky",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Steaming",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Cloudy",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Misty",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Murky",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Grave",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Dismal",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Perilous",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Grim",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Nightmarish",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Cryptic",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Brilliant",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Dazzling",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Glorious",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Gracious",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Superb",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Stunning",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Sunny",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Munificent",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Luminous",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Lambent",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Blustery",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Gusty",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Stormy",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Breezy",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Swift",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Alacritous",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Fleet",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Nimble",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Rapid",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Winged",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Tough",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Strong",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Rustic",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Crushing",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Thick",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Muddy",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Dense",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Hefty",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Iron",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Metallic",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Proficient",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Precise",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Accurate",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Acute",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Pointed",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Gritty",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Arctic",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Glacial",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Freezing",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Cryogenic",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Fragile",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Powdered",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Melting",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Reflective",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Heroic",
+      "tree": null
+    },
+    {
+      "name": "Majestic",
+      "tree": null
+    },
+    {
+      "name": "Mythic",
+      "tree": null
+    },
+    {
+      "name": "Celestial",
+      "tree": null
+    },
+    {
+      "name": "Astral",
+      "tree": null
+    },
+    {
+      "name": "Mittens\u0027",
+      "tree": null
+    },
+    {
+      "name": "Garrulous",
+      "tree": null
+    },
+    {
+      "name": "Sublime",
+      "tree": null
+    },
+    {
+      "name": "Mystic",
+      "tree": null
+    },
+    {
+      "name": "Weird",
+      "tree": null
+    },
+    {
+      "name": "Bizarre",
+      "tree": null
+    },
+    {
+      "name": "Multicolored",
+      "tree": null
+    },
+    {
+      "name": "Cluttered",
+      "tree": null
+    },
+    {
+      "name": "Phenomenal",
+      "tree": null
+    },
+    {
+      "name": "Glowing",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Sparkling",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Valiant",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Righteous",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Virtuous",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Sacred",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Saint\u0027s",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Rocky",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Stalwart",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Reinforced",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Monumental",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Chiseled",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Golem\u0027s",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Igneous",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Fiery",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Defiant",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Energized",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Warm",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Demon\u0027s",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Chilly",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Frosted",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Shivering",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Snowy",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Cold",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Wendigo\u0027s",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Dark",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Haunted",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Cursed",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Faded",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Ghostly",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Phantom\u0027s",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Upgraded",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Augmented",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Argent",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Mechanical",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Automated",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Prisoner\u0027s",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Ethereal",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Speedy",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Thin",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Echoing",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Illusory",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Sprite\u0027s",
+      "tree": "WINDWALKER"
+    }
+  ],
+  "nounItemNames": [
+    {
+      "name": "Trinket",
+      "tree": null
+    },
+    {
+      "name": "Bauble",
+      "tree": null
+    },
+    {
+      "name": "Charm",
+      "tree": null
+    },
+    {
+      "name": "Bangle",
+      "tree": null
+    },
+    {
+      "name": "Boon",
+      "tree": null
+    },
+    {
+      "name": "Broach",
+      "tree": null
+    },
+    {
+      "name": "Band",
+      "tree": null
+    },
+    {
+      "name": "Sundial",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Crown",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Bijou",
+      "tree": null
+    },
+    {
+      "name": "Bead",
+      "tree": null
+    },
+    {
+      "name": "Armilla",
+      "tree": null
+    },
+    {
+      "name": "Aegis",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Curio",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Bracers",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Cloak",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Codex",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Blade",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Chalk",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Quiver",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Catalyst",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Cape",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Icicle",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Memento",
+      "tree": null
+    },
+    {
+      "name": "Relic",
+      "tree": null
+    },
+    {
+      "name": "Talisman",
+      "tree": null
+    },
+    {
+      "name": "Amulet",
+      "tree": null
+    },
+    {
+      "name": "Ornament",
+      "tree": null
+    },
+    {
+      "name": "Diadem",
+      "tree": null
+    },
+    {
+      "name": "Sheath",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Lavaliere",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Jewel",
+      "tree": null
+    },
+    {
+      "name": "Chain",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Tome",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Gem",
+      "tree": null
+    },
+    {
+      "name": "Staff",
+      "tree": null
+    },
+    {
+      "name": "Scroll",
+      "tree": null
+    },
+    {
+      "name": "Medallion",
+      "tree": null
+    },
+    {
+      "name": "Tablet",
+      "tree": null
+    },
+    {
+      "name": "Scepter",
+      "tree": null
+    },
+    {
+      "name": "Leaf",
+      "tree": null
+    },
+    {
+      "name": "Vial",
+      "tree": null
+    },
+    {
+      "name": "Vessel",
+      "tree": null
+    },
+    {
+      "name": "Whistle",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Compass",
+      "tree": null
+    },
+    {
+      "name": "Shard",
+      "tree": null
+    },
+    {
+      "name": "Rose",
+      "tree": null
+    },
+    {
+      "name": "Wart",
+      "tree": null
+    },
+    {
+      "name": "Orb",
+      "tree": null
+    },
+    {
+      "name": "Ring",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Ingot",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Ember",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Ice",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Dagger",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Ammunition",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Wings",
+      "tree": "WINDWALKER"
+    }
+  ],
+  "nounConcepts": [
+    {
+      "name": "Power",
+      "tree": null
+    },
+    {
+      "name": "Flame",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Light",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "the Hunt",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Fear",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Terror",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Wonder",
+      "tree": null
+    },
+    {
+      "name": "Alarm",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Dread",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Death",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Panic",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Demons",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Influence",
+      "tree": null
+    },
+    {
+      "name": "Might",
+      "tree": null
+    },
+    {
+      "name": "Potency",
+      "tree": null
+    },
+    {
+      "name": "Strength",
+      "tree": null
+    },
+    {
+      "name": "Dominion",
+      "tree": null
+    },
+    {
+      "name": "Supremacy",
+      "tree": null
+    },
+    {
+      "name": "Control",
+      "tree": null
+    },
+    {
+      "name": "Direction",
+      "tree": null
+    },
+    {
+      "name": "Guidance",
+      "tree": null
+    },
+    {
+      "name": "Command",
+      "tree": null
+    },
+    {
+      "name": "Awe",
+      "tree": null
+    },
+    {
+      "name": "Marvel",
+      "tree": null
+    },
+    {
+      "name": "Fascination",
+      "tree": null
+    },
+    {
+      "name": "Miracles",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Remedies",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Mending",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Healing",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Restoration",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Panacea",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Recovery",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "the Cure",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Tracking",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Pursuit",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Archery",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Bowmanship",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "the Deadeye",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Fletching",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Metal",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Silver",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Alloy",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "Inferno",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Radiation",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Bonfires",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Misery",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Suffering",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Hellfire",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Hellspawn",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Torture",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Combustion",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Burning",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Incineration",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Grounding",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Soil",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Terrain",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Dust",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Muck",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Filth",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Rubble",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Debris",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Nature",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Creation",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Environment",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Temperament",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Essence",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Fortitude",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Resilience",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Perseverance",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Frost",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Sleet",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Snow",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Chill",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Tundra",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Taiga",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Knowledge",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Wisdom",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Understanding",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Stamina",
+      "tree": null
+    },
+    {
+      "name": "Composure",
+      "tree": null
+    },
+    {
+      "name": "Tolerance",
+      "tree": null
+    },
+    {
+      "name": "Serenity",
+      "tree": null
+    },
+    {
+      "name": "Resignation",
+      "tree": null
+    },
+    {
+      "name": "Stoicism",
+      "tree": null
+    },
+    {
+      "name": "Serendipity",
+      "tree": null
+    },
+    {
+      "name": "Discovery",
+      "tree": null
+    },
+    {
+      "name": "Breeze",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Gusts",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Storm",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Whirlwind",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Force",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Gales",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Hurricanes",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Cyclones",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Tempest",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Blizzard",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Conquest",
+      "tree": null
+    },
+    {
+      "name": "Victory",
+      "tree": null
+    },
+    {
+      "name": "Triumph",
+      "tree": null
+    },
+    {
+      "name": "Glory",
+      "tree": null
+    },
+    {
+      "name": "Vindication",
+      "tree": null
+    },
+    {
+      "name": "Merit",
+      "tree": null
+    },
+    {
+      "name": "Compassion",
+      "tree": null
+    },
+    {
+      "name": "Loyalty",
+      "tree": null
+    },
+    {
+      "name": "Persistence",
+      "tree": null
+    },
+    {
+      "name": "Humor",
+      "tree": null
+    },
+    {
+      "name": "Courage",
+      "tree": null
+    },
+    {
+      "name": "Bravery",
+      "tree": null
+    },
+    {
+      "name": "Assistance",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Fortune",
+      "tree": null
+    },
+    {
+      "name": "Prosperity",
+      "tree": null
+    },
+    {
+      "name": "Bounty",
+      "tree": null
+    },
+    {
+      "name": "Wealth",
+      "tree": null
+    },
+    {
+      "name": "Arrogance",
+      "tree": null
+    },
+    {
+      "name": "Confusion",
+      "tree": null
+    },
+    {
+      "name": "Persuasion",
+      "tree": null
+    },
+    {
+      "name": "Lust",
+      "tree": null
+    },
+    {
+      "name": "Gluttony",
+      "tree": null
+    },
+    {
+      "name": "Greed",
+      "tree": null
+    },
+    {
+      "name": "Sloth",
+      "tree": null
+    },
+    {
+      "name": "Wrath",
+      "tree": null
+    },
+    {
+      "name": "Envy",
+      "tree": null
+    },
+    {
+      "name": "Pride",
+      "tree": null
+    },
+    {
+      "name": "the Stars",
+      "tree": null
+    },
+    {
+      "name": "the Depths",
+      "tree": null
+    },
+    {
+      "name": "Summer",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Winter",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Autumn",
+      "tree": "WINDWALKER"
+    },
+    {
+      "name": "Spring",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Medicine",
+      "tree": "DAWNBRINGER"
+    },
+    {
+      "name": "Dirt",
+      "tree": "EARTHBOUND"
+    },
+    {
+      "name": "Pyromania",
+      "tree": "FLAMECALLER"
+    },
+    {
+      "name": "Stillness",
+      "tree": "FROSTBORN"
+    },
+    {
+      "name": "Regicide",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Night",
+      "tree": "SHADOWDANCER"
+    },
+    {
+      "name": "Artillery",
+      "tree": "STEELSAGE"
+    },
+    {
+      "name": "the Wind",
+      "tree": "WINDWALKER"
+    }
+  ]
 }

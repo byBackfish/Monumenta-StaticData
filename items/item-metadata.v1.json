@@ -1,11 +1,7 @@
 {
   "schemaVersion": 1,
-  "weaponsThatAreTools": [
-    "Clearcut/valley"
-  ],
-  "toolsThatAreWeapons": [
-    "Veilripper/ring"
-  ],
+  "weaponsThatAreTools": ["Clearcut/valley"],
+  "toolsThatAreWeapons": ["Veilripper/ring"],
   "allowedWeaponTypes": [
     "Axe",
     "Scythe",

@@ -558,10 +558,7 @@
         {
           "id": "clear",
           "name": "Clear",
-          "requires": [
-            "power_nodes",
-            "souls"
-          ],
+          "requires": ["power_nodes", "souls"],
           "triggers": [
             {
               "type": "subtitle",

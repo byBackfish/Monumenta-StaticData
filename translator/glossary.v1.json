@@ -1,12 +1,4 @@
 {
   "schemaVersion": 1,
-  "ignoredWords": [
-    "mr",
-    "omw",
-    "sskt",
-    "skt",
-    "gs",
-    "hf",
-    "portal"
-  ]
+  "ignoredWords": ["mr", "omw", "sskt", "skt", "gs", "hf", "portal"]
 }
