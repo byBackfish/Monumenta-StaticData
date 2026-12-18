@@ -1222,6 +1222,7 @@
         {
           "id": "construct_kill",
           "name": "Construct Kill",
+          "since": "construct_start",
           "triggers": [
             {
               "type": "chat",
@@ -1242,6 +1243,7 @@
         {
           "id": "armory_kill",
           "name": "Armory Kill",
+          "since": "armory_start",
           "triggers": [
             {
               "type": "title",
@@ -1262,6 +1264,7 @@
         {
           "id": "orasomn_50",
           "name": "Orasomn 50%",
+          "since": "orasomn_start",
           "triggers": [
             {
               "type": "chat",
@@ -1272,6 +1275,7 @@
         {
           "id": "orasomn_death",
           "name": "Orasomn Death",
+          "since": "orasomn_start",
           "triggers": [
             {
               "type": "chat",

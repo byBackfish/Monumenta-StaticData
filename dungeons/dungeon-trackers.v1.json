@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "dungeons": [
+    {
+      "worldName": "zenith",
+      "displayName": "Zenith",
+      "renderExtraTimeMs": 30000,
+      "trackSpawners": true,
+      "floorSummaryRegex": "^\\[Zenith Party] You received a Celestial Gift for clearing the floor! Check your Trinket to claim the gift\\.$",
+      "counters": [
+        {
+          "label": "Rooms",
+          "initialValue": -1,
+          "max": 10,
+          "isBoolean": false,
+          "patterns": [
+            {
+              "regex": "^\\[Zenith Party] Spawned new (.+?) room(?:\\s+\\([^)]+\\))?!$",
+              "action": "INCREMENT"
+            },
+            {
+              "regex": "^\\[Zenith Party] You received a Celestial Gift for clearing the floor! Check your Trinket to claim the gift\\.$",
+              "action": "RESET_ALL"
+            },
+            {
+              "regex": "^\\[Zenith Party] Sending you to loot room [0-9]+$",
+              "action": "RESET_ALL"
+            },
+            {
+              "regex": "^Transferring you to zenith(.+|)$",
+              "action": "RESET_ALL"
+            }
+          ]
+        },
+        {
+          "label": "Reward",
+          "initialValue": 0,
+          "isBoolean": true,
+          "patterns": [
+            {
+              "regex": "^\\[Zenith Party] This room's (.+?) reward has been found!$",
+              "action": "SET_TRUE"
+            },
+            {
+              "regex": "^\\[Zenith Party] Spawned new (.+?) room(?:\\s+\\([^)]+\\))?!$",
+              "action": "SET_FALSE"
+            },
+            {
+              "regex": "^\\[Zenith Party] You received a Celestial Gift for clearing the floor! Check your Trinket to claim the gift\\.$",
+              "action": "RESET_ALL"
+            },
+            {
+              "regex": "^\\[Zenith Party] Sending you to loot room [0-9]+$",
+              "action": "RESET_ALL"
+            },
+            {
+              "regex": "^Transferring you to zenith(.+|)$",
+              "action": "RESET_ALL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worldName": "indigo",
+      "displayName": "Indigo",
+      "counters": [
+        {
+          "label": "Grappling Hook",
+          "initialValue": 0,
+          "max": 4,
+          "patterns": [
+            {
+              "exact": "Your Grappling Hook's range has increased. Players currently not online will need to go to a Grappling Hook station to receive the upgrade.",
+              "action": "INCREMENT"
+            },
+            {
+              "exact": "Your Grappling Hook's range has increased, and it has gained an additional charge. Players currently not online will need to go to a Grappling Hook station to receive the upgrade.",
+              "action": "INCREMENT"
+            }
+          ]
+        },
+        {
+          "label": "Minibosses",
+          "initialValue": 0,
+          "max": 4,
+          "patterns": [
+            {
+              "regex": "A crystal in the center of Phyrrys has lit up\\. The Locus Tower's seal weakens\\. \\[\\d/4]",
+              "action": "INCREMENT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worldName": "cyan",
+      "displayName": "Cyan",
+      "counters": [
+        {
+          "label": "Crystals",
+          "initialValue": 0,
+          "max": 2,
+          "patterns": [
+            {
+              "exact": "As the last power source is deactivated, the barrier crystal violently explodes.",
+              "action": "INCREMENT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worldName": "lime",
+      "displayName": "Lime",
+      "counters": [
+        {
+          "label": "Conduits",
+          "initialValue": 0,
+          "max": 4,
+          "patterns": [
+            {
+              "regex": "The Curse of (.+?) has been removed from the undercity\\.",
+              "action": "INCREMENT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worldName": "lightgray",
+      "displayName": "Light Gray",
+      "counters": [
+        {
+          "label": "Torches",
+          "initialValue": 0,
+          "max": 3,
+          "patterns": [
+            {
+              "exact": "The mirror shatters and the air around you becomes slightly warmer. A torch has been lit near the Sacred Mirror.",
+              "action": "INCREMENT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worldName": "forum",
+      "displayName": "Forum",
+      "counters": [
+        {
+          "label": "Campfires",
+          "initialValue": 0,
+          "max": 3,
+          "patterns": [
+            {
+              "exact": "The souls trapped in the flames have been released, helping to light your way forward.",
+              "action": "INCREMENT"
+            }
+          ]
+        },
+        {
+          "label": "Chains",
+          "initialValue": 0,
+          "max": 3,
+          "patterns": [
+            {
+              "exact": "The sounds of mechanisms in the distance rumble through the Forum's halls.",
+              "action": "INCREMENT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "worldName": "magenta",
+      "displayName": "Magenta",
+      "counters": [
+        {
+          "label": "Activated Totems",
+          "initialValue": 0,
+          "max": 9,
+          "patterns": [
+            {
+              "regex": "Totem\\s*(\\d+) has been activated\\.",
+              "action": "INCREMENT"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

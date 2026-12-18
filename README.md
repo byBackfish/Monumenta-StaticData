@@ -9,3 +9,6 @@ Static JSON data consumed by MonumentaAddons.
 - `tov/treasures-of-viridia.v1.json`: Known Treasures of Viridia candidate locations.
 - `translator/glossary.v1.json`: Translator glossary of words that should never be translated (replaced with `__KEEP<index>__` before API calls).
 - `alerts/alerts.v1.json`: Chat alert definitions. Each alert has an id/displayName, the text to display when triggered, and a list of chat message triggers (compared against stripped chat messages).
+- `charms/zenith-charms.v1.json`: Zenith Charm noun-to-vanilla-item mappings, rarity colors, CP budgets, effect rarity budget costs, and charm type multipliers.
+- `dungeons/dungeon-trackers.v1.json`: Per-dungeon counter definitions and chat regex/exact triggers for the Dungeon Tracker HUD overlay.
+- `worlds/worlds.v1.json`: Monumenta internal world IDs mapped to display names, POI types, and regions.
