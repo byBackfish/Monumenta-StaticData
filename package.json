@@ -1,0 +1,13 @@
+{
+  "name": "monumenta-static-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static JSON data consumed by MonumentaAddons.",
+  "scripts": {
+    "format": "prettier --write \"**/*.json\"",
+    "format:check": "prettier --check \"**/*.json\""
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
